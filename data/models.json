@@ -1226,6 +1226,14 @@
     "status": "live"
   },
   {
+    "id": "kimi-k3",
+    "provider": "Moonshot",
+    "capabilities": [
+      "text"
+    ],
+    "status": "live"
+  },
+  {
     "id": "kimi-k2.7-code",
     "provider": "Moonshot",
     "capabilities": [
@@ -1235,7 +1243,15 @@
     "status": "live"
   },
   {
-    "id": "kimi-k2.6",
+    "id": "kimi-k3.1-pro",
+    "provider": "Moonshot",
+    "capabilities": [
+      "text"
+    ],
+    "status": "live"
+  },
+  {
+    "id": "kimi-k2.7-code-highspeed",
     "provider": "Moonshot",
     "capabilities": [
       "text"
@@ -1252,23 +1268,7 @@
     "status": "live"
   },
   {
-    "id": "kimi-k3",
-    "provider": "Moonshot",
-    "capabilities": [
-      "text"
-    ],
-    "status": "live"
-  },
-  {
-    "id": "kimi-k3.1-pro",
-    "provider": "Moonshot",
-    "capabilities": [
-      "text"
-    ],
-    "status": "live"
-  },
-  {
-    "id": "kimi-k2.7-code-highspeed",
+    "id": "kimi-k2.6",
     "provider": "Moonshot",
     "capabilities": [
       "text"
@@ -1793,6 +1793,14 @@
       "text"
     ],
     "status": "preview"
+  },
+  {
+    "id": "stepfun/step-5",
+    "provider": "Qwen",
+    "capabilities": [
+      "text"
+    ],
+    "status": "live"
   },
   {
     "id": "qwen3-coder-flash-2025-07-28",
@@ -3130,16 +3138,7 @@
     "status": "live"
   },
   {
-    "id": "qwen-plus-latest",
-    "provider": "Qwen",
-    "capabilities": [
-      "text"
-    ],
-    "contextWindow": 131072,
-    "status": "preview"
-  },
-  {
-    "id": "qwen2.5-0.5b-instruct",
+    "id": "qwen-turbo-0919",
     "provider": "Qwen",
     "capabilities": [
       "text"
@@ -3157,25 +3156,25 @@
     "status": "live"
   },
   {
-    "id": "qwen-turbo-0919",
+    "id": "qwen2.5-0.5b-instruct",
     "provider": "Qwen",
     "capabilities": [
       "text"
     ],
     "contextWindow": 131072,
     "status": "live"
+  },
+  {
+    "id": "qwen-plus-latest",
+    "provider": "Qwen",
+    "capabilities": [
+      "text"
+    ],
+    "contextWindow": 131072,
+    "status": "preview"
   },
   {
     "id": "qwen2.5-1.5b-instruct",
-    "provider": "Qwen",
-    "capabilities": [
-      "text"
-    ],
-    "contextWindow": 131072,
-    "status": "live"
-  },
-  {
-    "id": "qwen2-0.5b-instruct",
     "provider": "Qwen",
     "capabilities": [
       "text"
@@ -3194,6 +3193,15 @@
   },
   {
     "id": "qwen2-57b-a14b-instruct",
+    "provider": "Qwen",
+    "capabilities": [
+      "text"
+    ],
+    "contextWindow": 131072,
+    "status": "live"
+  },
+  {
+    "id": "qwen2-0.5b-instruct",
     "provider": "Qwen",
     "capabilities": [
       "text"
@@ -3228,7 +3236,7 @@
     "status": "live"
   },
   {
-    "id": "qwen1.5-0.5b-chat",
+    "id": "qwen-72b-chat",
     "provider": "Qwen",
     "capabilities": [
       "text"
@@ -3252,14 +3260,6 @@
     "status": "live"
   },
   {
-    "id": "qwen-7b-chat",
-    "provider": "Qwen",
-    "capabilities": [
-      "text"
-    ],
-    "status": "live"
-  },
-  {
     "id": "qwen-14b-chat",
     "provider": "Qwen",
     "capabilities": [
@@ -3268,7 +3268,7 @@
     "status": "live"
   },
   {
-    "id": "qwen-72b-chat",
+    "id": "qwen-7b-chat",
     "provider": "Qwen",
     "capabilities": [
       "text"
@@ -3276,7 +3276,7 @@
     "status": "live"
   },
   {
-    "id": "qwen1.5-72b-chat",
+    "id": "qwen1.5-0.5b-chat",
     "provider": "Qwen",
     "capabilities": [
       "text"
@@ -3301,15 +3301,6 @@
     "status": "live"
   },
   {
-    "id": "qwen-max-longcontext",
-    "provider": "Qwen",
-    "capabilities": [
-      "text"
-    ],
-    "contextWindow": 1000000,
-    "status": "live"
-  },
-  {
     "id": "qwen1.5-14b-chat",
     "provider": "Qwen",
     "capabilities": [
@@ -3326,7 +3317,15 @@
     "status": "live"
   },
   {
-    "id": "qwen-max",
+    "id": "qwen1.5-72b-chat",
+    "provider": "Qwen",
+    "capabilities": [
+      "text"
+    ],
+    "status": "live"
+  },
+  {
+    "id": "qwen-max-longcontext",
     "provider": "Qwen",
     "capabilities": [
       "text"
@@ -3341,6 +3340,15 @@
       "text"
     ],
     "contextWindow": 131072,
+    "status": "live"
+  },
+  {
+    "id": "qwen-max",
+    "provider": "Qwen",
+    "capabilities": [
+      "text"
+    ],
+    "contextWindow": 1000000,
     "status": "live"
   },
   {
@@ -3629,18 +3637,6 @@
     "id": "claude-haiku-4-5-20251001",
     "provider": "Anthropic",
     "name": "Claude Haiku 4.5",
-    "capabilities": [
-      "text",
-      "image",
-      "pdf"
-    ],
-    "contextWindow": 200000,
-    "status": "live"
-  },
-  {
-    "id": "claude-sonnet-4-5-20250929",
-    "provider": "Anthropic",
-    "name": "Claude Sonnet 4.5",
     "capabilities": [
       "text",
       "image",
