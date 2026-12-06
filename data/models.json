@@ -1226,20 +1226,12 @@
     "status": "live"
   },
   {
-    "id": "kimi-k2.7-code",
+    "id": "kimi-k2.7-code-highspeed",
     "provider": "Moonshot",
     "capabilities": [
       "text"
     ],
     "contextWindow": 131072,
-    "status": "live"
-  },
-  {
-    "id": "kimi-k3.1-pro-highspeed",
-    "provider": "Moonshot",
-    "capabilities": [
-      "text"
-    ],
     "status": "live"
   },
   {
@@ -1251,16 +1243,7 @@
     "status": "live"
   },
   {
-    "id": "kimi-k2.7-code-highspeed",
-    "provider": "Moonshot",
-    "capabilities": [
-      "text"
-    ],
-    "contextWindow": 131072,
-    "status": "live"
-  },
-  {
-    "id": "kimi-k2.6",
+    "id": "kimi-k2.7-code",
     "provider": "Moonshot",
     "capabilities": [
       "text"
@@ -1274,6 +1257,23 @@
     "capabilities": [
       "text"
     ],
+    "status": "live"
+  },
+  {
+    "id": "kimi-k3.1-pro-highspeed",
+    "provider": "Moonshot",
+    "capabilities": [
+      "text"
+    ],
+    "status": "live"
+  },
+  {
+    "id": "kimi-k2.6",
+    "provider": "Moonshot",
+    "capabilities": [
+      "text"
+    ],
+    "contextWindow": 131072,
     "status": "live"
   },
   {
@@ -3162,24 +3162,6 @@
     "status": "live"
   },
   {
-    "id": "qwen-plus-latest",
-    "provider": "Qwen",
-    "capabilities": [
-      "text"
-    ],
-    "contextWindow": 131072,
-    "status": "preview"
-  },
-  {
-    "id": "qwen2.5-0.5b-instruct",
-    "provider": "Qwen",
-    "capabilities": [
-      "text"
-    ],
-    "contextWindow": 131072,
-    "status": "live"
-  },
-  {
     "id": "qwen2.5-math-1.5b-instruct",
     "provider": "Qwen",
     "capabilities": [
@@ -3198,25 +3180,25 @@
     "status": "live"
   },
   {
+    "id": "qwen2.5-0.5b-instruct",
+    "provider": "Qwen",
+    "capabilities": [
+      "text"
+    ],
+    "contextWindow": 131072,
+    "status": "live"
+  },
+  {
+    "id": "qwen-plus-latest",
+    "provider": "Qwen",
+    "capabilities": [
+      "text"
+    ],
+    "contextWindow": 131072,
+    "status": "preview"
+  },
+  {
     "id": "qwen2.5-1.5b-instruct",
-    "provider": "Qwen",
-    "capabilities": [
-      "text"
-    ],
-    "contextWindow": 131072,
-    "status": "live"
-  },
-  {
-    "id": "qwen2-0.5b-instruct",
-    "provider": "Qwen",
-    "capabilities": [
-      "text"
-    ],
-    "contextWindow": 131072,
-    "status": "live"
-  },
-  {
-    "id": "qwen2-7b-instruct",
     "provider": "Qwen",
     "capabilities": [
       "text"
@@ -3234,7 +3216,25 @@
     "status": "live"
   },
   {
+    "id": "qwen2-7b-instruct",
+    "provider": "Qwen",
+    "capabilities": [
+      "text"
+    ],
+    "contextWindow": 131072,
+    "status": "live"
+  },
+  {
     "id": "qwen2-1.5b-instruct",
+    "provider": "Qwen",
+    "capabilities": [
+      "text"
+    ],
+    "contextWindow": 131072,
+    "status": "live"
+  },
+  {
+    "id": "qwen2-0.5b-instruct",
     "provider": "Qwen",
     "capabilities": [
       "text"
@@ -3260,6 +3260,22 @@
     "status": "live"
   },
   {
+    "id": "qwen-14b-chat",
+    "provider": "Qwen",
+    "capabilities": [
+      "text"
+    ],
+    "status": "live"
+  },
+  {
+    "id": "qwen-7b-chat",
+    "provider": "Qwen",
+    "capabilities": [
+      "text"
+    ],
+    "status": "live"
+  },
+  {
     "id": "qwen1.5-0.5b-chat",
     "provider": "Qwen",
     "capabilities": [
@@ -3276,30 +3292,6 @@
     "status": "live"
   },
   {
-    "id": "qwen-1.8b-longcontext-chat",
-    "provider": "Qwen",
-    "capabilities": [
-      "text"
-    ],
-    "status": "live"
-  },
-  {
-    "id": "qwen-7b-chat",
-    "provider": "Qwen",
-    "capabilities": [
-      "text"
-    ],
-    "status": "live"
-  },
-  {
-    "id": "qwen-14b-chat",
-    "provider": "Qwen",
-    "capabilities": [
-      "text"
-    ],
-    "status": "live"
-  },
-  {
     "id": "qwen-72b-chat",
     "provider": "Qwen",
     "capabilities": [
@@ -3308,7 +3300,7 @@
     "status": "live"
   },
   {
-    "id": "qwen1.5-72b-chat",
+    "id": "qwen-1.8b-longcontext-chat",
     "provider": "Qwen",
     "capabilities": [
       "text"
@@ -3333,15 +3325,6 @@
     "status": "live"
   },
   {
-    "id": "qwen-max-longcontext",
-    "provider": "Qwen",
-    "capabilities": [
-      "text"
-    ],
-    "contextWindow": 1000000,
-    "status": "live"
-  },
-  {
     "id": "qwen1.5-14b-chat",
     "provider": "Qwen",
     "capabilities": [
@@ -3358,7 +3341,15 @@
     "status": "live"
   },
   {
-    "id": "qwen-max",
+    "id": "qwen1.5-72b-chat",
+    "provider": "Qwen",
+    "capabilities": [
+      "text"
+    ],
+    "status": "live"
+  },
+  {
+    "id": "qwen-max-longcontext",
     "provider": "Qwen",
     "capabilities": [
       "text"
@@ -3377,6 +3368,15 @@
   },
   {
     "id": "qwen-max-0107",
+    "provider": "Qwen",
+    "capabilities": [
+      "text"
+    ],
+    "contextWindow": 1000000,
+    "status": "live"
+  },
+  {
+    "id": "qwen-max",
     "provider": "Qwen",
     "capabilities": [
       "text"
