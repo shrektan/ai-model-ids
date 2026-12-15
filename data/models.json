@@ -1226,11 +1226,12 @@
     "status": "live"
   },
   {
-    "id": "kimi-k3.1-pro",
+    "id": "kimi-k2.7-code-highspeed",
     "provider": "Moonshot",
     "capabilities": [
       "text"
     ],
+    "contextWindow": 131072,
     "status": "live"
   },
   {
@@ -1251,7 +1252,7 @@
     "status": "live"
   },
   {
-    "id": "kimi-k3",
+    "id": "kimi-k3.1-pro",
     "provider": "Moonshot",
     "capabilities": [
       "text"
@@ -1268,12 +1269,11 @@
     "status": "live"
   },
   {
-    "id": "kimi-k2.7-code-highspeed",
+    "id": "kimi-k3",
     "provider": "Moonshot",
     "capabilities": [
       "text"
     ],
-    "contextWindow": 131072,
     "status": "live"
   },
   {
@@ -1795,7 +1795,7 @@
     "status": "preview"
   },
   {
-    "id": "MiniMax/MiniMax-M4",
+    "id": "deepseek-v4.1-flash-1214",
     "provider": "Qwen",
     "capabilities": [
       "text"
@@ -1803,12 +1803,12 @@
     "status": "live"
   },
   {
-    "id": "decision-model-preview",
+    "id": "MiniMax/MiniMax-M4",
     "provider": "Qwen",
     "capabilities": [
       "text"
     ],
-    "status": "preview"
+    "status": "live"
   },
   {
     "id": "qwen4-35b-a3b",
