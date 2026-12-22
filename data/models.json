@@ -1226,32 +1226,15 @@
     "status": "live"
   },
   {
-    "id": "kimi-k3.1-pro-highspeed",
+    "id": "kimi-k3.1-pro",
     "provider": "Moonshot",
     "capabilities": [
       "text"
     ],
-    "status": "live"
-  },
-  {
-    "id": "kimi-k2.6",
-    "provider": "Moonshot",
-    "capabilities": [
-      "text"
-    ],
-    "contextWindow": 131072,
     "status": "live"
   },
   {
     "id": "kimi-k3",
-    "provider": "Moonshot",
-    "capabilities": [
-      "text"
-    ],
-    "status": "live"
-  },
-  {
-    "id": "kimi-k3.1-pro",
     "provider": "Moonshot",
     "capabilities": [
       "text"
@@ -1274,6 +1257,23 @@
       "text"
     ],
     "contextWindow": 131072,
+    "status": "live"
+  },
+  {
+    "id": "kimi-k2.6",
+    "provider": "Moonshot",
+    "capabilities": [
+      "text"
+    ],
+    "contextWindow": 131072,
+    "status": "live"
+  },
+  {
+    "id": "kimi-k3.1-pro-highspeed",
+    "provider": "Moonshot",
+    "capabilities": [
+      "text"
+    ],
     "status": "live"
   },
   {
@@ -3515,6 +3515,30 @@
       "text"
     ],
     "contextWindow": 128000,
+    "status": "live"
+  },
+  {
+    "id": "claude-sonnet-5-6",
+    "provider": "Anthropic",
+    "name": "Claude Sonnet 5.6",
+    "capabilities": [
+      "text",
+      "image",
+      "pdf"
+    ],
+    "contextWindow": 1000000,
+    "status": "live"
+  },
+  {
+    "id": "claude-opus-5-6",
+    "provider": "Anthropic",
+    "name": "Claude Opus 5.6",
+    "capabilities": [
+      "text",
+      "image",
+      "pdf"
+    ],
+    "contextWindow": 1000000,
     "status": "live"
   },
   {
