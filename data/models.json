@@ -1226,7 +1226,7 @@
     "status": "live"
   },
   {
-    "id": "kimi-k3.1-pro-highspeed",
+    "id": "kimi-k3.2-flash",
     "provider": "Moonshot",
     "capabilities": [
       "text"
@@ -1242,7 +1242,7 @@
     "status": "live"
   },
   {
-    "id": "kimi-k3.2-flash",
+    "id": "kimi-k3.1-pro-highspeed",
     "provider": "Moonshot",
     "capabilities": [
       "text"
